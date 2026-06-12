@@ -1,24 +1,90 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
-
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
+import { Stack } from "expo-router";
 
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
-
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <Stack>
+      <Stack.Screen
+        name="index"
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="forgot-password/index"
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="admin-login/index"
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="concursos/index"
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="admin/index"
+        options={{
+          headerShown: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="materias/[concursoId]"
+        options={{
+          title: "Matérias",
+          headerStyle: {
+            backgroundColor: "#F5F7FB",
+          },
+          headerTintColor: "#111827",
+          headerShadowVisible: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="tarefas/[materiaId]"
+        options={{
+          title: "Tarefas",
+          headerStyle: {
+            backgroundColor: "#F5F7FB",
+          },
+          headerTintColor: "#111827",
+          headerShadowVisible: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="revisoes/[materiaId]"
+        options={{
+          title: "Revisões",
+          headerStyle: {
+            backgroundColor: "#F5F7FB",
+          },
+          headerTintColor: "#111827",
+          headerShadowVisible: false,
+        }}
+      />
+
+      <Stack.Screen
+        name="desempenho/[materiaId]"
+        options={{
+          title: "Desempenho",
+          headerStyle: {
+            backgroundColor: "#F5F7FB",
+          },
+          headerTintColor: "#111827",
+          headerShadowVisible: false,
+        }}
+      />
+    </Stack>
   );
 }

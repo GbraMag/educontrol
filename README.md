@@ -1,50 +1,138 @@
-# Welcome to your Expo app 👋
+# EduControl
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+EduControl é um aplicativo mobile desenvolvido com Expo e React Native para auxiliar na organização de estudos para concursos. O sistema permite cadastrar concursos, matérias, tarefas e revisões espaçadas, além de acompanhar o desempenho do estudante.
 
-## Get started
+## Objetivo do projeto
 
-1. Install dependencies
+O objetivo do projeto é oferecer uma forma simples de organizar a rotina de estudos, controlando tarefas pendentes, tarefas concluídas e revisões futuras. O aplicativo também possui separação de dados por usuário e uma área administrativa para acompanhamento geral.
 
-   ```bash
-   npm install
-   ```
+## Funcionalidades
 
-2. Start the app
+* Cadastro e login de usuários
+* Recuperação de senha
+* Validação de e-mail e senha
+* Cadastro, edição e exclusão de concursos
+* Cadastro, edição e exclusão de matérias
+* Cadastro, edição, conclusão e exclusão de tarefas
+* Geração automática de revisões espaçadas ao concluir uma tarefa
+* Revisões programadas para 1, 3 e 7 dias após o estudo
+* Filtros para tarefas e revisões
+* Tela de desempenho por matéria
+* Painel administrativo com resumo geral do sistema
+* Exclusão de contas comuns pelo administrador
+* Exclusão da própria conta pelo usuário comum
+* Separação de dados entre usuários
 
-   ```bash
-   npx expo start
-   ```
+## Tecnologias utilizadas
 
-In the output, you'll find options to open the app in a
+* React Native
+* Expo
+* TypeScript
+* Expo Router
+* Expo SQLite
+* React Native Web
+* React Native Safe Area Context
+* Expo Vector Icons
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Banco de dados
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+O projeto utiliza SQLite local por meio da biblioteca Expo SQLite. Os dados são armazenados no próprio dispositivo durante o uso do aplicativo.
 
-## Get a fresh project
+Principais tabelas utilizadas:
 
-When you're ready, run:
+* users
+* session
+* concursos
+* materias
+* tarefas
+* revisoes
 
-```bash
-npm run reset-project
+## Acesso administrativo
+
+O aplicativo possui uma conta administrativa fixa para visualização dos dados gerais do sistema.
+
+E-mail:
+
+```txt
+admin@educontrol.com
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Senha:
 
-## Learn more
+```txt
+admin123
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## Como executar o projeto
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Primeiro, instale as dependências:
 
-## Join the community
+```bash
+npm install
+```
 
-Join our community of developers creating universal apps.
+Depois, execute o projeto:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npx expo start
+```
+
+Para limpar o cache antes de executar:
+
+```bash
+npx expo start -c
+```
+
+Após iniciar o Expo, abra o aplicativo no celular utilizando o Expo Go.
+
+## Observação sobre execução
+
+O projeto foi desenvolvido e testado principalmente em dispositivo móvel utilizando o Expo Go. Como o aplicativo utiliza SQLite local, o foco da execução é no ambiente mobile.
+
+## Estrutura principal do projeto
+
+```txt
+app
+src
+  database
+  screens
+assets
+components
+constants
+hooks
+```
+
+A pasta `app` contém as rotas do Expo Router.
+A pasta `src/database` contém os arquivos responsáveis pelo banco de dados.
+A pasta `src/screens` contém as telas principais do aplicativo.
+
+## Principais telas
+
+* Login
+* Recuperação de senha
+* Concursos
+* Matérias
+* Tarefas
+* Revisões
+* Desempenho
+* Login administrativo
+* Painel administrativo
+
+## Dificuldades encontradas
+
+Durante o desenvolvimento, uma das dificuldades foi a execução pelo Android Studio, pois o computador não suportou bem o emulador por limitação de memória. Por isso, os testes foram realizados principalmente pelo Expo Go no celular.
+
+Outra dificuldade foi ajustar a rolagem das telas, principalmente nas listas de tarefas e revisões. Também foram feitos ajustes nas rotas, no banco de dados e na separação dos dados entre usuários.
+
+## Status do projeto
+
+O projeto está funcionando com as principais funcionalidades solicitadas:
+
+* Login de usuário comum
+* Login administrativo
+* Cadastro de concursos, matérias e tarefas
+* Revisões espaçadas
+* Desempenho
+* Exclusão de conta
+* Separação de dados por usuário
+* Painel administrativo

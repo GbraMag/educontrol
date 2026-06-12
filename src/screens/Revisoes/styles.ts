@@ -1,0 +1,221 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#F5F7FB",
+  },
+  list: {
+    padding: 24,
+    paddingTop: 64,
+    paddingBottom: 40,
+  },
+  logo: {
+    color: "#2563EB",
+    fontSize: 24,
+    fontWeight: "bold",
+    marginBottom: 8,
+  },
+  title: {
+    color: "#111827",
+    fontSize: 32,
+    fontWeight: "bold",
+  },
+  subtitle: {
+    color: "#6B7280",
+    fontSize: 16,
+    marginTop: 8,
+    marginBottom: 20,
+    lineHeight: 22,
+  },
+  infoCard: {
+    backgroundColor: "#EFF6FF",
+    padding: 16,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: "#BFDBFE",
+    marginBottom: 16,
+  },
+  infoTitle: {
+    color: "#1D4ED8",
+    fontSize: 16,
+    fontWeight: "bold",
+    marginBottom: 6,
+  },
+  infoText: {
+    color: "#1E3A8A",
+    fontSize: 14,
+    lineHeight: 20,
+  },
+  summaryCard: {
+    backgroundColor: "#FFFFFF",
+    padding: 18,
+    borderRadius: 18,
+    borderWidth: 1,
+    borderColor: "#E5E7EB",
+    marginBottom: 20,
+  },
+  summaryTitle: {
+    color: "#111827",
+    fontSize: 18,
+    fontWeight: "bold",
+    marginBottom: 14,
+  },
+  progressBackground: {
+    height: 12,
+    backgroundColor: "#E5E7EB",
+    borderRadius: 999,
+    overflow: "hidden",
+    marginBottom: 8,
+  },
+  progressFill: {
+    height: "100%",
+    backgroundColor: "#2563EB",
+    borderRadius: 999,
+  },
+  progressText: {
+    color: "#6B7280",
+    fontSize: 14,
+    marginBottom: 16,
+  },
+  summaryRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    gap: 10,
+  },
+  summaryItem: {
+    flex: 1,
+    backgroundColor: "#F9FAFB",
+    padding: 12,
+    borderRadius: 14,
+    alignItems: "center",
+  },
+  summaryValue: {
+    color: "#111827",
+    fontSize: 22,
+    fontWeight: "bold",
+  },
+  summaryLabel: {
+    color: "#6B7280",
+    fontSize: 12,
+    marginTop: 4,
+  },
+  sectionTitle: {
+    color: "#111827",
+    fontSize: 20,
+    fontWeight: "bold",
+    marginBottom: 12,
+  },
+  filterRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 8,
+    marginBottom: 16,
+  },
+  filterButton: {
+    backgroundColor: "#FFFFFF",
+    width: "48%",
+    paddingVertical: 10,
+    borderRadius: 12,
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: "#D1D5DB",
+  },
+  filterButtonActive: {
+    backgroundColor: "#2563EB",
+    borderColor: "#2563EB",
+  },
+  filterButtonText: {
+    color: "#6B7280",
+    fontSize: 13,
+    fontWeight: "bold",
+  },
+  filterButtonTextActive: {
+    color: "#FFFFFF",
+  },
+  emptyText: {
+    color: "#6B7280",
+    fontSize: 15,
+  },
+  card: {
+    backgroundColor: "#FFFFFF",
+    padding: 18,
+    borderRadius: 18,
+    marginBottom: 14,
+    borderWidth: 1,
+    borderColor: "#E5E7EB",
+  },
+  cardHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    marginBottom: 14,
+    gap: 12,
+  },
+  badge: {
+    backgroundColor: "#DBEAFE",
+    color: "#1D4ED8",
+    fontSize: 12,
+    fontWeight: "bold",
+    paddingVertical: 6,
+    paddingHorizontal: 10,
+    borderRadius: 999,
+  },
+  statusBadge: {
+    backgroundColor: "#FEF3C7",
+    paddingVertical: 6,
+    paddingHorizontal: 10,
+    borderRadius: 999,
+  },
+  statusBadgeDone: {
+    backgroundColor: "#DCFCE7",
+  },
+  statusBadgeLate: {
+    backgroundColor: "#FEE2E2",
+  },
+  statusBadgeText: {
+    color: "#92400E",
+    fontSize: 12,
+    fontWeight: "bold",
+  },
+  statusBadgeTextDone: {
+    color: "#166534",
+  },
+  statusBadgeTextLate: {
+    color: "#991B1B",
+  },
+  cardTitle: {
+    color: "#111827",
+    fontSize: 18,
+    fontWeight: "bold",
+    marginBottom: 14,
+  },
+  detailBox: {
+    backgroundColor: "#F9FAFB",
+    padding: 12,
+    borderRadius: 12,
+    marginBottom: 10,
+  },
+  detailLabel: {
+    color: "#6B7280",
+    fontSize: 13,
+    marginBottom: 4,
+  },
+  detailValue: {
+    color: "#111827",
+    fontSize: 15,
+    fontWeight: "600",
+  },
+  button: {
+    backgroundColor: "#16A34A",
+    padding: 14,
+    borderRadius: 14,
+    alignItems: "center",
+    marginTop: 8,
+  },
+  buttonText: {
+    color: "#FFFFFF",
+    fontSize: 15,
+    fontWeight: "bold",
+  },
+});
